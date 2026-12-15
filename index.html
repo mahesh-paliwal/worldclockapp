@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Clock</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">TIME AROUND THE WORLD</p>
+        <h1>World Clock</h1>
+        <p class="subtitle">The current time, wherever you are.</p>
+      </div>
+      <div class="live-indicator"><span></span> LIVE</div>
+    </header>
+
+    <section class="clock-grid" id="clockGrid" aria-label="World clocks">
+      <article class="clock-card" data-zone="America/New_York">
+        <div class="card-top"><span class="flag">🇺🇸</span><span class="country">UNITED STATES</span></div>
+        <h2>New York</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">America/New_York</p>
+      </article>
+      <article class="clock-card" data-zone="Europe/London">
+        <div class="card-top"><span class="flag">🇬🇧</span><span class="country">UNITED KINGDOM</span></div>
+        <h2>London</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">Europe/London</p>
+      </article>
+      <article class="clock-card" data-zone="Australia/Sydney">
+        <div class="card-top"><span class="flag">🇦🇺</span><span class="country">AUSTRALIA</span></div>
+        <h2>Sydney</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">Australia/Sydney</p>
+      </article>
+      <article class="clock-card" data-zone="Asia/Kolkata">
+        <div class="card-top"><span class="flag">🇮🇳</span><span class="country">INDIA</span></div>
+        <h2>New Delhi</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">Asia/Kolkata</p>
+      </article>
+      <article class="clock-card" data-zone="Asia/Shanghai">
+        <div class="card-top"><span class="flag">🇨🇳</span><span class="country">CHINA</span></div>
+        <h2>Shanghai</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">Asia/Shanghai</p>
+      </article>
+      <article class="clock-card" data-zone="Europe/Budapest">
+        <div class="card-top"><span class="flag">🇭🇺</span><span class="country">HUNGARY</span></div>
+        <h2>Budapest</h2><p class="date">Loading date…</p>
+        <p class="time">--:--:--</p><p class="zone">Europe/Budapest</p>
+      </article>
+    </section>
+
+    <footer>Times update automatically · Your device's clock is used as the reference</footer>
+  </main>
+</body>
+</html>
